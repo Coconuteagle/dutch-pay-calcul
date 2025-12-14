@@ -413,10 +413,32 @@
             font-size: 0.9rem;
         }
 
+        .api-link-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            background: rgba(99, 102, 241, 0.1);
+            color: #818cf8;
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            border-radius: 12px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s;
+            box-sizing: border-box;
+        }
+
+        .api-link-btn:hover {
+            background: rgba(99, 102, 241, 0.2);
+            border-color: #6366f1;
+        }
+
         .modal-btns {
             display: flex;
-            justify-content: flex-end;
-            gap: 8px;
+            gap: 10px;
+            margin-top: 20px;
         }
 
         .btn-cancel {
@@ -495,6 +517,11 @@
                 Google Gemini API 키를 입력해주세요.<br>
                 키는 브라우저에만 저장됩니다.
             </p>
+
+            <a href="https://aistudio.google.com/app/apikey" target="_blank" class="api-link-btn">
+                🔑 API 키 발급받기 (Google AI Studio)
+            </a>
+
             <input type="password" id="apiKeyInput" placeholder="API Key 입력 (AIza...)">
             <div class="modal-btns">
                 <button class="btn-cancel" onclick="closeSettings()">취소</button>
